@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《指尖解压盒》隐私政策</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.75;
+      color: #222;
+      background: #f7f8fa;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      font-size: 24px;
+      margin: 0 0 8px;
+      color: #111;
+    }
+    .meta {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #eee;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 24px 0 10px;
+      color: #111;
+    }
+    p, li {
+      font-size: 15px;
+      color: #333;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f9fafb;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>《指尖解压盒》隐私政策</h1>
+    <div class="meta">
+      <div><strong>应用名称：</strong>指尖解压盒（TactileLab）</div>
+      <div><strong>应用包名：</strong>com.tactilelab.app</div>
+      <div><strong>开发者 / 运营主体：</strong>Kaoru的工作室</div>
+      <div><strong>生效与更新日期：</strong>2026 年 12 月 30 日</div>
+    </div>
+
+    <p>欢迎使用由 <strong>Kaoru的工作室</strong>（以下简称“我们”）开发与运营的《指尖解压盒》（以下简称“本应用”）。我们非常重视您的个人信息与隐私保护。本政策旨在向您清晰说明本应用在您使用过程中如何处理信息、调用系统权限以及接入第三方 SDK。请您在使用本应用前仔细阅读本政策。</p>
+
+    <h2>一、核心原则与本地数据存储</h2>
+    <ul>
+      <li>本应用核心体验为本地物理交互与程序化声学解压，不要求注册账号，不建立自有用户服务器，也不收集您的姓名、身份证号、手机号等实名敏感信息。</li>
+      <li>您的已解锁小物记录、每日限免轮换状态与音效偏好仅保存在您本机设备的本地存储（Local Storage）中；您随时可通过清除应用数据或卸载本应用彻底删除全部本地记录。</li>
+      <li>在您首次启动本应用并主动点击「同意并开始体验」前，本应用不会初始化任何第三方广告 SDK，也不会向外发送任何设备信息。</li>
+    </ul>
+
+    <h2>二、系统权限使用说明（权限最小化）</h2>
+    <p>本应用严格遵循权限最小化原则，仅申请保障基础功能与广告加载所必需的系统权限：</p>
+    <ul>
+      <li><strong>网络访问权限（INTERNET / ACCESS_NETWORK_STATE）：</strong>仅用于在您主动触发激励视频广告时加载与展示广告内容，以及判断当前网络连通状态。</li>
+      <li><strong>震动控制权限（VIBRATE）：</strong>用于提供各类解压小物的线性马达触觉与震动反馈。</li>
+    </ul>
+    <p>我们<strong>不会</strong>申请通讯录、相册/存储读写、相机、麦克风、短信、通话记录或精确地理位置等敏感权限。</p>
+
+    <h2>三、第三方 SDK 接入说明</h2>
+    <p>为支持应用免费体验，本应用仅接入了以下第三方广告 SDK，且<strong>承诺零开屏、零插屏强制弹窗广告</strong>，仅在您主动点击「看视频解锁」时加载和展示激励视频：</p>
+    <table>
+      <thead>
+        <tr>
+          <th>SDK 名称</th>
+          <th>所属主体</th>
+          <th>使用目的</th>
+          <th>可能收集的信息</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>TapADN（Dirichlet）广告 SDK</td>
+          <td>上海艾得蒽数字科技有限公司</td>
+          <td>由用户主动触发的激励视频广告加载、展示、奖励发放与反作弊统计</td>
+          <td>设备型号、操作系统版本、网络状态、OAID / Android ID 等必要设备基础信息</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>上述第三方 SDK 仅在您阅读并点击同意本隐私政策弹窗后才会初始化。第三方 SDK 对信息的处理同时遵循其自身的隐私政策与相关法律法规。</p>
+
+    <h2>四、您的权利</h2>
+    <ul>
+      <li><strong>随时查阅：</strong>您随时可以在本应用内点击「收纳盒」右上角的「隐私政策」按钮重新查阅本政策摘要与第三方 SDK 说明。</li>
+      <li><strong>撤回同意与清除数据：</strong>如您不希望继续使用本应用或撤回同意，可在首次弹窗选择「暂不同意并退出」，或在系统设置中清除本应用数据、卸载本应用，所有本地保存的数据将一并删除。</li>
+    </ul>
+
+    <h2>五、未成年人保护</h2>
+    <p>本应用为单机休闲解压类应用（适龄提示 8 周岁+），不含内购付费、社交聊天及不良内容。我们鼓励监护人指导未成年人合理使用移动设备，若监护人对未成年人使用本应用存在任何疑问，可通过下方联系方式与我们沟通。</p>
+
+    <h2>六、隐私政策更新与联系我们</h2>
+    <p>如本应用的功能、权限或第三方 SDK 发生实质性变更，我们将及时更新本隐私政策并在应用内提示您重新查阅。</p>
+    <p>如您对本隐私政策或个人信息保护有任何疑问、意见或建议，可通过 TapTap 开发者主页 <strong>Kaoru的工作室</strong>（《指尖解压盒》官方社区与反馈入口）联系我们，我们将在收到后的 15 个工作日内尽快核查并回复。</p>
+
+    <footer>
+      © 2026 Kaoru的工作室 · 《指尖解压盒》（TactileLab）
+    </footer>
+  </div>
+</body>
+</html>
